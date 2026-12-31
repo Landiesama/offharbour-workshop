@@ -6,10 +6,29 @@
 
 A standalone Windows desktop workshop for creating, customizing, and packaging add-on vehicles for the World of Tanks **2.3.1.2 offline** client. No Blender required.
 
+- **[Download the app for Windows x64](https://github.com/Landiesama/offharbour-workshop/releases/latest/download/WoT_Workshop_20261230_Tool.zip)**
 - **[Workshop releases](https://github.com/Landiesama/offharbour-workshop/releases/tag/v20261230)**
 - **[TAP 2.0 release](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0)**
 - **[Bilingual technical manuals](docs/manuals/README.md)**
 - **[Chinese README](README_ZH.md)**
+
+## Download the app (players)
+
+**Windows x64 — no Python or Blender installation required.**
+
+### ▶ [Download WoT_Workshop_20261230_Tool.zip](https://github.com/Landiesama/offharbour-workshop/releases/latest/download/WoT_Workshop_20261230_Tool.zip)
+
+- Size: **133,186,238 bytes**
+- SHA-256: `ebbf0010c915a2befb05b4897be8a838cfb16c21b1face49c9bafb640b316415`
+- [Latest release page](https://github.com/Landiesama/offharbour-workshop/releases/latest) — release checks, checksums and dates
+- [Detailed download and installation notes](docs/Download.md)
+
+1. Download the ZIP and extract it.
+2. Run `WoT_Workshop_20261230/WoT_Workshop_20261230.exe`.
+3. Choose the interface language on first launch.
+4. Open the Vehicles page and select your WoT client folder. The bundled prerequisite mods are installed automatically when missing.
+
+This is the prebuilt, ready-to-run player package. The source tree, TAP 2.0 package and technical manuals are additional downloads on the release pages.
 
 ## Releases
 

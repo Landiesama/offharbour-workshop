@@ -1,6 +1,7 @@
 # Documentation index
 
 - [Repository README](../README.md) · [中文说明](../README_ZH.md)
+- [Download and install the packaged app](Download.md)
 - [Tool introduction (EN)](Tool_Introduction_EN.md)
 - [Workshop release notes 2026-12-30 (EN)](Release_Notes_EN.md)
 - [Workshop release notes 2026-12-30 (ZH)](Release_Notes_ZH.md)

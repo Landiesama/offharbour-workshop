@@ -6,10 +6,29 @@
 
 这是一个独立的 Windows 桌面工坊，用于制作、修改和打包 World of Tanks **2.3.1.2 离线客户端**的添加式载具，无需 Blender。
 
+- **[下载 Windows x64 打包版应用](https://github.com/Landiesama/offharbour-workshop/releases/latest/download/WoT_Workshop_20261230_Tool.zip)**
 - **[工坊发布页](https://github.com/Landiesama/offharbour-workshop/releases/tag/v20261230)**
 - **[TAP 2.0 发布页](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0)**
 - **[中英文技术手册](docs/manuals/README.md)**
 - **[English README](README.md)**
+
+## 玩家下载（打包版应用）
+
+**Windows x64，直接运行，无需安装 Python 或 Blender。**
+
+### ▶ [下载 WoT_Workshop_20261230_Tool.zip](https://github.com/Landiesama/offharbour-workshop/releases/latest/download/WoT_Workshop_20261230_Tool.zip)
+
+- 大小：**133,186,238 字节**
+- SHA-256：`ebbf0010c915a2befb05b4897be8a838cfb16c21b1face49c9bafb640b316415`
+- [最新发布页](https://github.com/Landiesama/offharbour-workshop/releases/latest)：查看自检、校验和与发布说明
+- [下载与安装说明](docs/Download.md)
+
+1. 下载 ZIP 并解压。
+2. 运行 `WoT_Workshop_20261230/WoT_Workshop_20261230.exe`。
+3. 首次启动选择界面语言。
+4. 在“车辆”页选择自己的 WoT 客户端目录；缺少前置模组时会自动安装。
+
+这是可直接使用的预编译玩家包。源码树、TAP 2.0 发布包和技术手册在相关发布页另行下载。
 
 ## 发布内容
 
