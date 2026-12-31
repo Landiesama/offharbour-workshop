@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "tests": 200,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "skipped_reasons": [],
+  "duration_seconds": 14.469,
+  "patterns": [
+    "test_workshop_collision*.py",
+    "test_workshop_armor_native_export.py",
+    "test_workshop_armor_stage_integration.py",
+    "test_workshop_armor_export.py",
+    "test_workshop_design_workflow.py",
+    "test_workshop_havok*.py",
+    "test_workshop_tap*.py",
+    "test_workshop_native_assembly.py",
+    "test_workshop_delivery.py",
+    "test_workshop_package_*.py"
+  ],
+  "scope": "reusable collision geometry, package merge, armor review, native export, TAP and delivery",
+  "live_deployment_performed": false
+}

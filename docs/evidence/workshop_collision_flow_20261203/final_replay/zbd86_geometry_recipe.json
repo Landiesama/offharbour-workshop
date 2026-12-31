@@ -1,0 +1,778 @@
+{
+  "schema": "workshop.complete_collision_geometry.v1",
+  "sdk": "20200200",
+  "components": {
+    "hull": {
+      "source_havok": "geometry_inputs/Hull.havok",
+      "sha256": "6ce6992ae0f7f886640f867146d0813d5d7d989433ae69f2a12b1c0e13a6693a",
+      "shape_item": 437,
+      "input_geometry_sha256": "b2a79dd722ea9d1f2840d24b2d4d1b08140c311993116718e211d5fcae90458d",
+      "validation": {
+        "schema": "workshop.collision_geometry.validation.v1",
+        "status": "PASS_THREE_BRANCH_GEOMETRY",
+        "sdk": "20200200",
+        "role": "hull",
+        "sha256": "6ce6992ae0f7f886640f867146d0813d5d7d989433ae69f2a12b1c0e13a6693a",
+        "bytes": 61504,
+        "item_count": 476,
+        "branches": {
+          "Collision Physics Data": {
+            "system_item": 12,
+            "body_array": 21,
+            "body_count": 3,
+            "shape_items": [
+              449,
+              459,
+              469
+            ],
+            "body_names": [
+              "s_armor_1",
+              "s_armor_2",
+              "s_armor_3"
+            ],
+            "reachable_geometry_items": [
+              448,
+              449,
+              458,
+              459,
+              468,
+              469
+            ],
+            "identity_body_poses": true
+          },
+          "Physics Physics Data": {
+            "system_item": 16,
+            "body_array": 24,
+            "body_count": 1,
+            "shape_items": [
+              437
+            ],
+            "body_names": [
+              "hull_physics"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              54,
+              63,
+              72,
+              81,
+              90,
+              99,
+              108,
+              117,
+              126,
+              135,
+              144,
+              153,
+              162,
+              171,
+              180,
+              189,
+              198,
+              207,
+              216,
+              225,
+              234,
+              243,
+              252,
+              261,
+              270,
+              279,
+              288,
+              297,
+              306,
+              315,
+              324,
+              333,
+              342,
+              351,
+              360,
+              369,
+              378,
+              387,
+              396,
+              405,
+              414,
+              423,
+              432,
+              437
+            ],
+            "identity_body_poses": true
+          },
+          "Trigger Physics Data": {
+            "system_item": 18,
+            "body_array": 26,
+            "body_count": 1,
+            "shape_items": [
+              437
+            ],
+            "body_names": [
+              "hull_trigger"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              54,
+              63,
+              72,
+              81,
+              90,
+              99,
+              108,
+              117,
+              126,
+              135,
+              144,
+              153,
+              162,
+              171,
+              180,
+              189,
+              198,
+              207,
+              216,
+              225,
+              234,
+              243,
+              252,
+              261,
+              270,
+              279,
+              288,
+              297,
+              306,
+              315,
+              324,
+              333,
+              342,
+              351,
+              360,
+              369,
+              378,
+              387,
+              396,
+              405,
+              414,
+              423,
+              432,
+              437
+            ],
+            "identity_body_poses": true
+          }
+        },
+        "compound_shape_item": 437,
+        "compound_child_shape_items": [
+          36,
+          45,
+          54,
+          63,
+          72,
+          81,
+          90,
+          99,
+          108,
+          117,
+          126,
+          135,
+          144,
+          153,
+          162,
+          171,
+          180,
+          189,
+          198,
+          207,
+          216,
+          225,
+          234,
+          243,
+          252,
+          261,
+          270,
+          279,
+          288,
+          297,
+          306,
+          315,
+          324,
+          333,
+          342,
+          351,
+          360,
+          369,
+          378,
+          387,
+          396,
+          405,
+          414,
+          423,
+          432
+        ],
+        "compound_bounds": {
+          "min": [
+            -1.3800101280212402,
+            0.4705699682235718,
+            -3.260010242462158
+          ],
+          "max": [
+            1.3800101280212402,
+            1.7011361122131348,
+            3.334010362625122
+          ],
+          "max_endpoint_error_m": 1.0251998901367188e-05,
+          "encloses_geometry": true
+        },
+        "compound_instance_count": 45,
+        "cached_bounds": {
+          "min": [
+            -1.380100131034851,
+            0.4704799950122833,
+            -3.2601001262664795
+          ],
+          "max": [
+            1.3801002502441406,
+            1.7012261152267456,
+            3.3341004848480225
+          ],
+          "max_endpoint_error_m": 2.9709190130233765e-07,
+          "encloses_geometry": true
+        },
+        "collision_triangles": 164,
+        "all_three_branches_geometry_present": true,
+        "all_items_root_reachable": true,
+        "no_unreachable_data": true,
+        "all_body_poses_identity": true,
+        "physics_trigger_share_new_role_compound": true,
+        "all_source_faces_exactly_once": true,
+        "max_actual_quant_error_m": 0.0025917813181877136,
+        "face_intents_verified": false,
+        "native_body_flags_verified": false,
+        "solid_geometry_consistency": {
+          "source_closed_oriented_shells": 2,
+          "source_boundary_samples": 1148,
+          "convex_surface_and_interior_samples": 528,
+          "sampled_source_boundary_covered": true,
+          "sampled_compound_contained_in_source_union": true,
+          "sampled_coverage": true,
+          "source_solid_equivalence_exact": false,
+          "tolerance_m": 5e-06,
+          "weld_tolerance_m": 1e-06,
+          "method": "closed shell topology + source-to-convex halfspaces + convex-to-source solid angle winding/surface distance"
+        },
+        "source_solid_equivalence_exact": false,
+        "sampled_coverage": true,
+        "full_runtime_semantics_validated": false,
+        "runtime_verified": false,
+        "game_tested": false,
+        "server_physics_synchronized": false,
+        "validation_scope": "observed SDK20200200 offline serialized geometry only"
+      }
+    },
+    "chassis": {
+      "source_havok": "geometry_inputs/Chassis.havok",
+      "sha256": "94fb056bfff4908d710a3c035be56bd357ef7d573faa67b8a1af8d5a610c484d",
+      "shape_item": 50,
+      "input_geometry_sha256": "b4feb1677d95bbc0c79f0740f54b5bca8638b24854c092a9412853bbaa97fa24",
+      "validation": {
+        "schema": "workshop.collision_geometry.validation.v1",
+        "status": "PASS_THREE_BRANCH_GEOMETRY",
+        "sdk": "20200200",
+        "role": "chassis",
+        "sha256": "94fb056bfff4908d710a3c035be56bd357ef7d573faa67b8a1af8d5a610c484d",
+        "bytes": 20815,
+        "item_count": 77,
+        "branches": {
+          "Collision Physics Data": {
+            "system_item": 12,
+            "body_array": 21,
+            "body_count": 2,
+            "shape_items": [
+              62,
+              72
+            ],
+            "body_names": [
+              "s_leftTrack",
+              "s_rightTrack"
+            ],
+            "reachable_geometry_items": [
+              61,
+              62,
+              71,
+              72
+            ],
+            "identity_body_poses": true
+          },
+          "Physics Physics Data": {
+            "system_item": 16,
+            "body_array": 24,
+            "body_count": 1,
+            "shape_items": [
+              50
+            ],
+            "body_names": [
+              "chassis_physics"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              50
+            ],
+            "identity_body_poses": true
+          },
+          "Trigger Physics Data": {
+            "system_item": 18,
+            "body_array": 26,
+            "body_count": 1,
+            "shape_items": [
+              50
+            ],
+            "body_names": [
+              "chassis_trigger"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              50
+            ],
+            "identity_body_poses": true
+          }
+        },
+        "compound_shape_item": 50,
+        "compound_child_shape_items": [
+          36,
+          45
+        ],
+        "compound_bounds": {
+          "min": [
+            -1.4331101179122925,
+            0.03998999670147896,
+            -3.1755101680755615
+          ],
+          "max": [
+            1.445410132408142,
+            1.1564100980758667,
+            2.46651029586792
+          ],
+          "max_endpoint_error_m": 1.0251998901367188e-05,
+          "encloses_geometry": true
+        },
+        "compound_instance_count": 2,
+        "cached_bounds": {
+          "min": [
+            -1.4332001209259033,
+            0.03989999368786812,
+            -3.175600051879883
+          ],
+          "max": [
+            1.445500135421753,
+            1.1565001010894775,
+            2.466600179672241
+          ],
+          "max_endpoint_error_m": 0.0001531236048322171,
+          "encloses_geometry": true
+        },
+        "collision_triangles": 56,
+        "all_three_branches_geometry_present": true,
+        "all_items_root_reachable": true,
+        "no_unreachable_data": true,
+        "all_body_poses_identity": true,
+        "physics_trigger_share_new_role_compound": true,
+        "all_source_faces_exactly_once": true,
+        "max_actual_quant_error_m": 0.001139576081186533,
+        "face_intents_verified": false,
+        "native_body_flags_verified": false,
+        "solid_geometry_consistency": {
+          "source_closed_oriented_shells": 2,
+          "source_boundary_samples": 392,
+          "convex_surface_and_interior_samples": 102,
+          "sampled_source_boundary_covered": true,
+          "sampled_compound_contained_in_source_union": true,
+          "sampled_coverage": true,
+          "source_solid_equivalence_exact": false,
+          "tolerance_m": 5e-06,
+          "weld_tolerance_m": 1e-06,
+          "method": "closed shell topology + source-to-convex halfspaces + convex-to-source solid angle winding/surface distance"
+        },
+        "source_solid_equivalence_exact": false,
+        "sampled_coverage": true,
+        "full_runtime_semantics_validated": false,
+        "runtime_verified": false,
+        "game_tested": false,
+        "server_physics_synchronized": false,
+        "validation_scope": "observed SDK20200200 offline serialized geometry only"
+      }
+    },
+    "turret": {
+      "source_havok": "geometry_inputs/Turret_01.havok",
+      "sha256": "961d43f291fa1c27c14ea21cab1a5444a643b9095580e6f6d00a038a867d9859",
+      "shape_item": 311,
+      "input_geometry_sha256": "652f0cf4ad0137f7c7c37ea916a40fec36b112158840438f7abfd9b258419968",
+      "validation": {
+        "schema": "workshop.collision_geometry.validation.v1",
+        "status": "PASS_THREE_BRANCH_GEOMETRY",
+        "sdk": "20200200",
+        "role": "turret",
+        "sha256": "961d43f291fa1c27c14ea21cab1a5444a643b9095580e6f6d00a038a867d9859",
+        "bytes": 44584,
+        "item_count": 338,
+        "branches": {
+          "Collision Physics Data": {
+            "system_item": 12,
+            "body_array": 21,
+            "body_count": 2,
+            "shape_items": [
+              323,
+              333
+            ],
+            "body_names": [
+              "s_armor_1",
+              "s_armor_2"
+            ],
+            "reachable_geometry_items": [
+              322,
+              323,
+              332,
+              333
+            ],
+            "identity_body_poses": true
+          },
+          "Physics Physics Data": {
+            "system_item": 16,
+            "body_array": 24,
+            "body_count": 1,
+            "shape_items": [
+              311
+            ],
+            "body_names": [
+              "turret_physics"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              54,
+              63,
+              72,
+              81,
+              90,
+              99,
+              108,
+              117,
+              126,
+              135,
+              144,
+              153,
+              162,
+              171,
+              180,
+              189,
+              198,
+              207,
+              216,
+              225,
+              234,
+              243,
+              252,
+              261,
+              270,
+              279,
+              288,
+              297,
+              306,
+              311
+            ],
+            "identity_body_poses": true
+          },
+          "Trigger Physics Data": {
+            "system_item": 18,
+            "body_array": 26,
+            "body_count": 1,
+            "shape_items": [
+              311
+            ],
+            "body_names": [
+              "turret_trigger"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              54,
+              63,
+              72,
+              81,
+              90,
+              99,
+              108,
+              117,
+              126,
+              135,
+              144,
+              153,
+              162,
+              171,
+              180,
+              189,
+              198,
+              207,
+              216,
+              225,
+              234,
+              243,
+              252,
+              261,
+              270,
+              279,
+              288,
+              297,
+              306,
+              311
+            ],
+            "identity_body_poses": true
+          }
+        },
+        "compound_shape_item": 311,
+        "compound_child_shape_items": [
+          36,
+          45,
+          54,
+          63,
+          72,
+          81,
+          90,
+          99,
+          108,
+          117,
+          126,
+          135,
+          144,
+          153,
+          162,
+          171,
+          180,
+          189,
+          198,
+          207,
+          216,
+          225,
+          234,
+          243,
+          252,
+          261,
+          270,
+          279,
+          288,
+          297,
+          306
+        ],
+        "compound_bounds": {
+          "min": [
+            -0.7650100588798523,
+            0.1799899935722351,
+            -0.7750101089477539
+          ],
+          "max": [
+            0.7650100588798523,
+            0.5950101613998413,
+            0.7750101089477539
+          ],
+          "max_endpoint_error_m": 1.0073184967041016e-05,
+          "encloses_geometry": true
+        },
+        "compound_instance_count": 31,
+        "cached_bounds": {
+          "min": [
+            -0.7651000618934631,
+            0.17989999055862427,
+            -0.7751001119613647
+          ],
+          "max": [
+            0.7651000618934631,
+            0.5951001644134521,
+            0.77510005235672
+          ],
+          "max_endpoint_error_m": 7.33562046661973e-08,
+          "encloses_geometry": true
+        },
+        "collision_triangles": 96,
+        "all_three_branches_geometry_present": true,
+        "all_items_root_reachable": true,
+        "no_unreachable_data": true,
+        "all_body_poses_identity": true,
+        "physics_trigger_share_new_role_compound": true,
+        "all_source_faces_exactly_once": true,
+        "max_actual_quant_error_m": 0.0007576265335083043,
+        "face_intents_verified": false,
+        "native_body_flags_verified": false,
+        "solid_geometry_consistency": {
+          "source_closed_oriented_shells": 2,
+          "source_boundary_samples": 672,
+          "convex_surface_and_interior_samples": 356,
+          "sampled_source_boundary_covered": true,
+          "sampled_compound_contained_in_source_union": true,
+          "sampled_coverage": true,
+          "source_solid_equivalence_exact": false,
+          "tolerance_m": 5e-06,
+          "weld_tolerance_m": 1e-06,
+          "method": "closed shell topology + source-to-convex halfspaces + convex-to-source solid angle winding/surface distance"
+        },
+        "source_solid_equivalence_exact": false,
+        "sampled_coverage": true,
+        "full_runtime_semantics_validated": false,
+        "runtime_verified": false,
+        "game_tested": false,
+        "server_physics_synchronized": false,
+        "validation_scope": "observed SDK20200200 offline serialized geometry only"
+      }
+    },
+    "gun": {
+      "source_havok": "geometry_inputs/Gun_01.havok",
+      "sha256": "debbda02913f3dd26defb4c3314ca82785f4245b77b614c54212aad732845bff",
+      "shape_item": 50,
+      "input_geometry_sha256": "3c395dc4b0fa67a0abafb27eb93736b073e0709601f3014d8df6fe974e3a1169",
+      "validation": {
+        "schema": "workshop.collision_geometry.validation.v1",
+        "status": "PASS_THREE_BRANCH_GEOMETRY",
+        "sdk": "20200200",
+        "role": "gun",
+        "sha256": "debbda02913f3dd26defb4c3314ca82785f4245b77b614c54212aad732845bff",
+        "bytes": 17656,
+        "item_count": 77,
+        "branches": {
+          "Collision Physics Data": {
+            "system_item": 12,
+            "body_array": 21,
+            "body_count": 2,
+            "shape_items": [
+              62,
+              72
+            ],
+            "body_names": [
+              "s_armor_1",
+              "s_gun"
+            ],
+            "reachable_geometry_items": [
+              61,
+              62,
+              71,
+              72
+            ],
+            "identity_body_poses": true
+          },
+          "Physics Physics Data": {
+            "system_item": 16,
+            "body_array": 24,
+            "body_count": 1,
+            "shape_items": [
+              50
+            ],
+            "body_names": [
+              "gun_physics"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              50
+            ],
+            "identity_body_poses": true
+          },
+          "Trigger Physics Data": {
+            "system_item": 18,
+            "body_array": 26,
+            "body_count": 1,
+            "shape_items": [
+              50
+            ],
+            "body_names": [
+              "gun_trigger"
+            ],
+            "reachable_geometry_items": [
+              36,
+              45,
+              50
+            ],
+            "identity_body_poses": true
+          }
+        },
+        "compound_shape_item": 50,
+        "compound_child_shape_items": [
+          36,
+          45
+        ],
+        "compound_bounds": {
+          "min": [
+            -0.24501001834869385,
+            -0.17500995099544525,
+            -0.500010073184967
+          ],
+          "max": [
+            0.15501001477241516,
+            0.1350100189447403,
+            1.417410135269165
+          ],
+          "max_endpoint_error_m": 1.0132789611816406e-05,
+          "encloses_geometry": true
+        },
+        "compound_instance_count": 2,
+        "cached_bounds": {
+          "min": [
+            -0.2451000213623047,
+            -0.1750999540090561,
+            -0.5001000761985779
+          ],
+          "max": [
+            0.155100017786026,
+            0.13510002195835114,
+            1.4175000190734863
+          ],
+          "max_endpoint_error_m": 0.00019552290905267,
+          "encloses_geometry": true
+        },
+        "collision_triangles": 40,
+        "all_three_branches_geometry_present": true,
+        "all_items_root_reachable": true,
+        "no_unreachable_data": true,
+        "all_body_poses_identity": true,
+        "physics_trigger_share_new_role_compound": true,
+        "all_source_faces_exactly_once": true,
+        "max_actual_quant_error_m": 0.0003299683332442793,
+        "face_intents_verified": false,
+        "native_body_flags_verified": false,
+        "solid_geometry_consistency": {
+          "source_closed_oriented_shells": 2,
+          "source_boundary_samples": 280,
+          "convex_surface_and_interior_samples": 78,
+          "sampled_source_boundary_covered": true,
+          "sampled_compound_contained_in_source_union": true,
+          "sampled_coverage": true,
+          "source_solid_equivalence_exact": false,
+          "tolerance_m": 5e-06,
+          "weld_tolerance_m": 1e-06,
+          "method": "closed shell topology + source-to-convex halfspaces + convex-to-source solid angle winding/surface distance"
+        },
+        "source_solid_equivalence_exact": false,
+        "sampled_coverage": true,
+        "full_runtime_semantics_validated": false,
+        "runtime_verified": false,
+        "game_tested": false,
+        "server_physics_synchronized": false,
+        "validation_scope": "observed SDK20200200 offline serialized geometry only"
+      }
+    }
+  },
+  "input_scope": "prepared exact local solid decomposition; geometry changes invalidate this recipe",
+  "runtime_evidence": {
+    "source": "user_report",
+    "statement": "测试通过",
+    "date_local": "2026-12-03",
+    "timezone": "Asia/Shanghai",
+    "package_sha256": "d6e2cc26f45d02df0c56574d638bb74ecedada06485adcff8543aa1afdc56a22",
+    "test_passed": true,
+    "scope": "User-reported acceptance of the current merged ZBD86 package; no per-scenario measurements supplied",
+    "assistant_observed_resolver_probe_lines": 0,
+    "captured_runtime": {
+      "package_loaded": true,
+      "hangar_ready": true,
+      "prior_capture": "artifacts/zbd86_stage4_unified/runtime_capture.json"
+    }
+  }
+}

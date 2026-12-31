@@ -1,0 +1,84 @@
+{
+  "status": "BOUND_THREE_CREW_TO_TURRET",
+  "project": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_50mm.wotproj",
+  "backup": "G:\\Builders Workshop\\Game mods\\WOT\\artifacts\\zbd86_crew_binding_review\\user_saved_before_binding.wotproj",
+  "before_sha256": "17474d918a3d8e534b325a0604fc5b0903c1e9518a39f2b007e530c6523a9642",
+  "after_sha256": "c6404f68bc862c26a48805bbd56fc0090256bac8f94b7ae5443b9114a3364578",
+  "vehicle_resource": "scripts/item_defs/vehicles/china/Ch_ZBD86A.xml",
+  "turret_origin": [
+    0.0,
+    1.44,
+    -0.496
+  ],
+  "changes": [
+    {
+      "crew": "commander1",
+      "before_target": "hull",
+      "after_target": "component:turret",
+      "before_local": [
+        -0.036,
+        1.601,
+        -0.79
+      ],
+      "after_local": [
+        -0.036,
+        0.161,
+        -0.294
+      ],
+      "world_center": [
+        -0.036,
+        1.601,
+        -0.79
+      ],
+      "world_shift_m": 0.0
+    },
+    {
+      "crew": "gunner1",
+      "before_target": "hull",
+      "after_target": "component:turret",
+      "before_local": [
+        0.373,
+        1.56,
+        -0.488
+      ],
+      "after_local": [
+        0.373,
+        0.12,
+        0.008
+      ],
+      "world_center": [
+        0.373,
+        1.56,
+        -0.488
+      ],
+      "world_shift_m": 0.0
+    },
+    {
+      "crew": "loader1",
+      "before_target": "hull",
+      "after_target": "component:turret",
+      "before_local": [
+        -0.365,
+        1.57,
+        -0.472
+      ],
+      "after_local": [
+        -0.365,
+        0.13,
+        0.024
+      ],
+      "world_center": [
+        -0.365,
+        1.57,
+        -0.472
+      ],
+      "world_shift_m": 2.220446049250313e-16
+    }
+  ],
+  "other_project_fields_unchanged": true,
+  "geometry_npz_unchanged": true,
+  "driver_unchanged": true,
+  "module_positions_and_health_unchanged": true,
+  "client_writes": false,
+  "game_runtime_tested": false
+}

@@ -1,0 +1,20 @@
+* text=auto eol=lf
+
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.dds binary
+*.wotmod binary
+*.dll binary
+*.pyd binary
+*.exe binary
+*.pyz binary
+*.zip binary
+*.ttf binary
+*.ico binary

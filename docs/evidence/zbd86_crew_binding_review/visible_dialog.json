@@ -1,0 +1,11 @@
+{
+  "window": "制作向导 · 乘员与内部模块",
+  "pid": 36188,
+  "visible": true,
+  "located_under_main_window_accessibility_tree": true,
+  "follow_control_labels": ["弹药架跟随", "发动机跟随", "油箱跟随", "车长跟随", "炮手跟随", "驾驶员跟随", "装填手跟随"],
+  "selection_readback_supported_by_accessibility_bridge": false,
+  "selection_and_motion_evidence": "dialog_acceptance.json",
+  "selection_evidence_type": "real_saved_project_offscreen_dialog_assertions",
+  "note": "Desktop window visibility and control labels observed separately from offscreen combo data and matrix assertions."
+}

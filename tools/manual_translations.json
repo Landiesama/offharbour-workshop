@@ -1,0 +1,523 @@
+{
+  "strings": {
+    "坦克名称": {
+      "en": "Tank name",
+      "ru": "Название танка",
+      "fr": "Nom du char"
+    },
+    "轻型坦克": {
+      "en": "Light tank",
+      "ru": "Лёгкий танк",
+      "fr": "Char léger"
+    },
+    "重型坦克": {
+      "en": "Heavy tank",
+      "ru": "Тяжёлый танк",
+      "fr": "Char lourd"
+    },
+    "坦克歼击车": {
+      "en": "Tank destroyer",
+      "ru": "Истребитель танков",
+      "fr": "Chasseur de chars"
+    },
+    "自行火炮": {
+      "en": "Self-propelled gun",
+      "ru": "САУ",
+      "fr": "Canon automoteur"
+    },
+    "等级": {
+      "en": "Tier",
+      "ru": "Уровень",
+      "fr": "Niveau"
+    },
+    "变换": {
+      "en": "Transform",
+      "ru": "Преобразование",
+      "fr": "Transformation"
+    },
+    "选择": {
+      "en": "Select",
+      "ru": "Выбрать",
+      "fr": "Sélectionner"
+    },
+    "兼容扫描": {
+      "en": "Compatibility scan",
+      "ru": "Проверка совместимости",
+      "fr": "Analyse de compatibilité"
+    },
+    "坦克表现与装甲设计": {
+      "en": "Tank performance & armor design",
+      "ru": "Характеристики танка и проектирование брони",
+      "fr": "Performances du char et conception du blindage"
+    },
+    "基础物理模板（只读）": {
+      "en": "Basic physics template (read-only)",
+      "ru": "Базовый физический шаблон (только для чтения)",
+      "fr": "Modèle physique de base (lecture seule)"
+    },
+    "检查并自动安装前置模组": {
+      "en": "Check and auto-install prerequisite mods",
+      "ru": "Проверить и автоматически установить обязательные моды",
+      "fr": "Vérifier et installer automatiquement les mods prérequis"
+    },
+    "保存履带配置": {
+      "en": "Save track configuration",
+      "ru": "Сохранить конфигурацию гусениц",
+      "fr": "Enregistrer la configuration des chenilles"
+    },
+    "转换履带贴图（99A通道）": {
+      "en": "Convert track texture (99A channel)",
+      "ru": "Конвертировать текстуру гусениц (канал 99A)",
+      "fr": "Convertir la texture des chenilles (canal 99A)"
+    },
+    "后坐预览 0–1": {
+      "en": "Recoil preview 0–1",
+      "ru": "Предпросмотр отдачи 0–1",
+      "fr": "Aperçu du recul 0–1"
+    },
+    "活动对象轴心": {
+      "en": "Active object pivot",
+      "ru": "Точка вращения активного объекта",
+      "fr": "Pivot de l’objet actif"
+    },
+    "选中对象轴心的中点": {
+      "en": "Midpoint of the selected object’s pivot",
+      "ru": "Середина точки вращения выделенного объекта",
+      "fr": "Point médian du pivot de l’objet sélectionné"
+    },
+    "世界原点": {
+      "en": "World origin",
+      "ru": "Начало мировых координат",
+      "fr": "Origine du monde"
+    },
+    "设置转轴": {
+      "en": "Set pivot",
+      "ru": "Установить точку вращения",
+      "fr": "Définir le pivot"
+    },
+    "添加转轴": {
+      "en": "Add pivot",
+      "ru": "Добавить точку вращения",
+      "fr": "Ajouter un pivot"
+    },
+    "设置转轴（最后选中的空物体）": {
+      "en": "Set pivot (last selected empty object)",
+      "ru": "Установить точку вращения (последний выбранный пустой объект)",
+      "fr": "Définir le pivot (dernier objet vide sélectionné)"
+    },
+    "设置转轴（活动空物体）": {
+      "en": "Set pivot (active empty object)",
+      "ru": "Установить точку вращения (активный пустой объект)",
+      "fr": "Définir le pivot (objet vide actif)"
+    },
+    "添加空物体转轴（Shift+A）": {
+      "en": "Add empty-object pivot (Shift+A)",
+      "ru": "Добавить пустой объект-точку вращения (Shift+A)",
+      "fr": "Ajouter un pivot objet vide (Maj+A)"
+    },
+    "检查 WoT 转轴映射": {
+      "en": "Check WoT pivot mapping",
+      "ru": "Проверить сопоставление точек вращения WoT",
+      "fr": "Vérifier le mappage des pivots WoT"
+    },
+    "WoT转轴映射检查": {
+      "en": "WoT pivot mapping check",
+      "ru": "Проверка сопоставления точек вращения WoT",
+      "fr": "Vérification du mappage des pivots WoT"
+    },
+    "新建": {
+      "en": "New",
+      "ru": "Создать",
+      "fr": "Nouveau"
+    },
+    "保存工程": {
+      "en": "Save project",
+      "ru": "Сохранить проект",
+      "fr": "Enregistrer le projet"
+    },
+    "从已有坦克添加部件": {
+      "en": "Add part from existing tank",
+      "ru": "Добавить деталь из существующего танка",
+      "fr": "Ajouter une pièce d’un char existant"
+    },
+    "本地预览：车库光照（近似）": {
+      "en": "Local preview: garage lighting (approximate)",
+      "ru": "Локальный предпросмотр: освещение гаража (приблизительно)",
+      "fr": "Aperçu local : éclairage du garage (approximatif)"
+    },
+    "本地预览：战斗光照（近似）": {
+      "en": "Local preview: battle lighting (approximate)",
+      "ru": "Локальный предпросмотр: боевое освещение (приблизительно)",
+      "fr": "Aperçu local : éclairage de combat (approximatif)"
+    },
+    "线框开关": {
+      "en": "Wireframe toggle",
+      "ru": "Переключатель каркаса",
+      "fr": "Bascule du fil de fer"
+    },
+    "透视 / 正交": {
+      "en": "Perspective / Orthographic",
+      "ru": "Перспектива / Ортографическая проекция",
+      "fr": "Perspective / Orthographique"
+    },
+    "前视": {
+      "en": "Front view",
+      "ru": "Вид спереди",
+      "fr": "Vue de face"
+    },
+    "后视": {
+      "en": "Rear view",
+      "ru": "Вид сзади",
+      "fr": "Vue arrière"
+    },
+    "左视": {
+      "en": "Left view",
+      "ru": "Вид слева",
+      "fr": "Vue de gauche"
+    },
+    "右视": {
+      "en": "Right view",
+      "ru": "Вид справа",
+      "fr": "Vue de droite"
+    },
+    "顶视": {
+      "en": "Top view",
+      "ru": "Вид сверху",
+      "fr": "Vue de dessus"
+    },
+    "齐射间隔 s": {
+      "en": "Salvo interval, s",
+      "ru": "Интервал залпа, с",
+      "fr": "Intervalle de salve, s"
+    },
+    "装填 s": {
+      "en": "Reload, s",
+      "ru": "Перезарядка, с",
+      "fr": "Rechargement, s"
+    },
+    "后坐 m": {
+      "en": "Recoil, m",
+      "ru": "Отдача, м",
+      "fr": "Recul, m"
+    },
+    "保存战斗坐标": {
+      "en": "Save battle coordinates",
+      "ru": "Сохранить боевые координаты",
+      "fr": "Enregistrer les coordonnées de combat"
+    },
+    "保存车辆参数": {
+      "en": "Save vehicle parameters",
+      "ru": "Сохранить параметры машины",
+      "fr": "Enregistrer les paramètres du véhicule"
+    },
+    "保存装甲标注": {
+      "en": "Save armor annotations",
+      "ru": "Сохранить разметку брони",
+      "fr": "Enregistrer les annotations de blindage"
+    },
+    "保存武器配置": {
+      "en": "Save weapon configuration",
+      "ru": "Сохранить конфигурацию вооружения",
+      "fr": "Enregistrer la configuration des armes"
+    },
+    "管理已有模组：拆分组合 / 卸载车包": {
+      "en": "Manage existing mods: split combinations / unload vehicle packages",
+      "ru": "Управление существующими модами: разделение наборов / выгрузка пакетов машин",
+      "fr": "Gérer les mods existants : séparer les combinaisons / décharger les paquets de véhicules"
+    },
+    "管理已有模组 · 拆分组合 / 卸载车包": {
+      "en": "Manage existing mods · split combinations / unload vehicle packages",
+      "ru": "Управление существующими модами · разделение наборов / выгрузка пакетов машин",
+      "fr": "Gérer les mods existants · séparer les combinaisons / décharger les paquets de véhicules"
+    },
+    "管理已有模组：卸载组合中的车包": {
+      "en": "Manage existing mods: unload packages from a combination",
+      "ru": "Управление существующими модами: выгрузка пакетов машин из набора",
+      "fr": "Gérer les mods existants : décharger des paquets d’une combinaison"
+    },
+    "模组目录：等待扫描": {
+      "en": "Mods folder: waiting for scan",
+      "ru": "Каталог модов: ожидание сканирования",
+      "fr": "Dossier des mods : en attente d’analyse"
+    },
+    "WoT 客户端目录": {
+      "en": "WoT client folder",
+      "ru": "Каталог клиента WoT",
+      "fr": "Répertoire du client WoT"
+    },
+    "选择客户端目录": {
+      "en": "Select client folder",
+      "ru": "Выберите каталог клиента",
+      "fr": "Sélectionnez le répertoire du client"
+    },
+    "检查已装模组：ID / 包路径冲突": {
+      "en": "Check installed mods: ID / package path conflicts",
+      "ru": "Проверка установленных модов: конфликты ID и пути пакета",
+      "fr": "Vérifier les mods installés : conflits d’ID / de chemin de paquet"
+    },
+    "装甲区域": {
+      "en": "Armor zone",
+      "ru": "Зона брони",
+      "fr": "Zone de blindage"
+    },
+    "装甲厚度 mm": {
+      "en": "Armor thickness, mm",
+      "ru": "Толщина брони, мм",
+      "fr": "Épaisseur du blindage, mm"
+    },
+    "导入装甲 OBJ": {
+      "en": "Import armor OBJ",
+      "ru": "Импортировать бронированный OBJ",
+      "fr": "Importer un OBJ de blindage"
+    },
+    "绑定完整三分支物理输入": {
+      "en": "Bind complete three-branch physics input",
+      "ru": "Привязать полный физический ввод из трёх ветвей",
+      "fr": "Lier l’entrée physique complète à trois branches"
+    },
+    "选择 AM 贴图": {
+      "en": "Select AM texture",
+      "ru": "Выбрать текстуру AM",
+      "fr": "Sélectionner la texture AM"
+    },
+    "生命值": {
+      "en": "Health",
+      "ru": "Прочность",
+      "fr": "Points de vie"
+    },
+    "所选建立组件组": {
+      "en": "Create component group from selection",
+      "ru": "Создать группу компонентов из выделения",
+      "fr": "Créer un groupe de composants à partir de la sélection"
+    },
+    "来源轴向与单位转换": {
+      "en": "Source axis and unit conversion",
+      "ru": "Преобразование осей и единиц источника",
+      "fr": "Conversion des axes et unités source"
+    },
+    "炮管光影修正": {
+      "en": "Gun barrel lighting correction",
+      "ru": "Коррекция освещения ствола орудия",
+      "fr": "Correction de l’éclairage du canon"
+    },
+    "默认：反转炮管顶点法线": {
+      "en": "Default: invert gun barrel vertex normals",
+      "ru": "По умолчанию: инвертировать нормали вершин ствола орудия",
+      "fr": "Par défaut : inverser les normales de sommet du canon"
+    },
+    "保留炮管顶点法线": {
+      "en": "Keep gun barrel vertex normals",
+      "ru": "Сохранить нормали вершин ствола орудия",
+      "fr": "Conserver les normales de sommet du canon"
+    },
+    "检查四组件": {
+      "en": "Check four components",
+      "ru": "Проверить четыре компонента",
+      "fr": "Vérifier les quatre composants"
+    },
+    "导出单个 .wotmod（TAP 兼容）": {
+      "en": "Export a single .wotmod (TAP compatible)",
+      "ru": "Экспортировать один .wotmod (совместим с TAP)",
+      "fr": "Exporter un seul .wotmod (compatible TAP)"
+    },
+    "  外观装配 → 装甲设计 → 检查与导出  ": {
+      "en": "  Appearance assembly → Armor design → Review & export  ",
+      "ru": "  Сборка внешнего вида → Проектирование брони → Проверка и экспорт  ",
+      "fr": "  Assemblage de l’apparence → Conception du blindage → Vérification et export  "
+    },
+    "下一步：设计表现 →": {
+      "en": "Next step: design presentation →",
+      "ru": "Следующий шаг: дизайн внешнего вида →",
+      "fr": "Étape suivante : concevoir la présentation →"
+    },
+    "战斗坐标（车库改动后战斗原因而不变：战斗读部件视觉里的挂点）": {
+      "en": "Battle coordinates (unchanged by garage edits; battle reads the mount point from the part visual)",
+      "ru": "Боевые координаты (не изменяются при правках в ангаре; бой считывает точку крепления из визуальной модели детали)",
+      "fr": "Coordonnées de combat (inchangées par les modifications du garage ; le combat lit le point d’ancrage dans le visuel de la pièce)"
+    },
+    "默认跟随车库：炮塔/火炮战斗位置取导出后的车库挂点。": {
+      "en": "Follow garage by default: turret/gun battle positions use the exported garage mount points.",
+      "ru": "По умолчанию следовать за ангаром: боевые позиции башни/орудия берутся из экспортированных точек крепления ангара.",
+      "fr": "Suivre le garage par défaut : les positions de combat de la tourelle/du canon utilisent les points d’ancrage exportés du garage."
+    },
+    "战斗坐标与车库一致（默认）": {
+      "en": "Battle coordinates match garage (default)",
+      "ru": "Боевые координаты совпадают с ангаром (по умолчанию)",
+      "fr": "Les coordonnées de combat correspondent au garage (par défaut)"
+    },
+    "读取当前战斗值": {
+      "en": "Read current battle values",
+      "ru": "Прочитать текущие боевые значения",
+      "fr": "Lire les valeurs de combat actuelles"
+    },
+    "俯角 °（向下，正数）": {
+      "en": "Depression angle ° (down, positive)",
+      "ru": "Угол склонения ° (вниз, положительное значение)",
+      "fr": "Angle de dépression ° (vers le bas, positif)"
+    },
+    "仰角 °（向上，正数）": {
+      "en": "Elevation angle ° (up, positive)",
+      "ru": "Угол возвышения ° (вверх, положительное значение)",
+      "fr": "Angle d’élévation ° (vers le haut, positif)"
+    },
+    "转速 °/s": {
+      "en": "Rotation speed °/s",
+      "ru": "Скорость вращения °/с",
+      "fr": "Vitesse de rotation °/s"
+    },
+    "修改已有坦克 · 只读来源": {
+      "en": "Modify existing tank · Read-only source",
+      "ru": "Изменить существующий танк · Только чтение источника",
+      "fr": "Modifier un char existant · Source en lecture seule"
+    },
+    "修改已有坦克！": {
+      "en": "Modify existing tank!",
+      "ru": "Изменить существующий танк!",
+      "fr": "Modifier un char existant !"
+    },
+    "已有坦克部件库 · 自由组合": {
+      "en": "Existing tank parts library · Free combinations",
+      "ru": "Библиотека деталей существующих танков · Свободная сборка",
+      "fr": "Bibliothèque de pièces de chars existants · Combinaisons libres"
+    },
+    "单炮塔": {
+      "en": "Single turret",
+      "ru": "Одна башня",
+      "fr": "Tourelle unique"
+    },
+    "单炮塔 · 多炮管设置": {
+      "en": "Single turret · Multi-barrel settings",
+      "ru": "Одна башня · Настройка нескольких орудий",
+      "fr": "Tourelle unique · Réglages multi-canons"
+    },
+    "固定翼 · Roll / Pitch / Yaw 与减速板预览": {
+      "en": "Fixed-wing · Roll / Pitch / Yaw and airbrake preview",
+      "ru": "Самолёт · Крен / Тангаж / Рыскание и предпросмотр воздушного тормоза",
+      "fr": "Avion · Roulis / Tangage / Lacet et aperçu de l’aérofrein"
+    },
+    "固定翼 · 前后起落架同步收放测试": {
+      "en": "Fixed-wing · Synchronized front/rear landing-gear retraction test",
+      "ru": "Самолёт · Синхронное убирание и выпуск переднего и заднего шасси",
+      "fr": "Avion · Test de rétraction/extraction synchronisée des trains avant et arrière"
+    },
+    "固定翼 · 后起落架镜像与收放测试": {
+      "en": "Fixed-wing · Rear landing-gear mirror and retraction test",
+      "ru": "Самолёт · Зеркалирование и уборка заднего шасси",
+      "fr": "Avion · Test de symétrie et de rétraction du train arrière"
+    },
+    "已安装 ID 清单": {
+      "en": "Installed IDs",
+      "ru": "Список установленных ID",
+      "fr": "Liste des ID installés"
+    },
+    "新车加载诊断 · 资源链与渲染分项": {
+      "en": "New vehicle load diagnostics · Resource chain and rendering details",
+      "ru": "Диагностика загрузки новой машины · Цепочка ресурсов и рендеринг",
+      "fr": "Diagnostic de chargement d’un nouveau véhicule · Chaîne de ressources et rendu"
+    },
+    "按步骤挑选坦克部件": {
+      "en": "Pick tank parts step by step",
+      "ru": "Пошаговый выбор деталей танка",
+      "fr": "Choisir les pièces du char étape par étape"
+    },
+    "船舶 · 离线碰撞面设计": {
+      "en": "Ship · Offline collision surface design",
+      "ru": "Корабль · Офлайн-проектирование поверхности столкновений",
+      "fr": "Navire · Conception hors ligne des surfaces de collision"
+    },
+    "船舶 · 乘员与模块设计（独立于客户端）": {
+      "en": "Ship · Crew and module design (independent of client)",
+      "ru": "Корабль · Проектирование экипажа и модулей (независимо от клиента)",
+      "fr": "Navire · Conception de l’équipage et des modules (indépendante du client)"
+    },
+    "船舶帆布布料与收放预览": {
+      "en": "Ship sail cloth and furling preview",
+      "ru": "Корабельная парусина и предпросмотр уборки",
+      "fr": "Tissu de voile du navire et aperçu du ferlage"
+    },
+    "直升机编辑器 · 当前工程": {
+      "en": "Helicopter editor · Current project",
+      "ru": "Редактор вертолёта · Текущий проект",
+      "fr": "Éditeur d’hélicoptères · Projet actuel"
+    },
+    "当前工程已切换，请重新打开直升机编辑器。": {
+      "en": "The current project has changed. Reopen the helicopter editor.",
+      "ru": "Текущий проект был переключён. Откройте редактор вертолёта заново.",
+      "fr": "Le projet actuel a été transféré. Veuillez rouvrir l’éditeur d’hélicoptères."
+    },
+    "请为你的坦克设计它的表现": {
+      "en": "Design how your tank will perform",
+      "ru": "Спроектируйте поведение вашего танка",
+      "fr": "Concevez le comportement de votre char"
+    },
+    "战斗挂点（炮塔 / 火炮的战斗位置）": {
+      "en": "Battle mounts (battle positions of turret/gun)",
+      "ru": "Боевые точки (боевые позиции башни и орудия)",
+      "fr": "Points de montage de combat (positions de combat de la tourelle et du canon)"
+    }
+  },
+  "templates": [
+    {
+      "segments": [
+        "",
+        ": 范围 ",
+        " 至 ",
+        ""
+      ],
+      "translations": {
+        "en": "{0}: Range {1} to {2}",
+        "ru": "{0}: диапазон от {1} до {2}",
+        "fr": "{0} : plage de {1} à {2}"
+      }
+    },
+    {
+      "segments": [
+        "\n多炮管：逐炮参数已打包；逐炮俯仰与直击伤害需另装 Offhangar2 ",
+        " 多炮管运行时候选包，待实机验收。"
+      ],
+      "translations": {
+        "en": "\nMulti-barrel: per-gun parameters are packed; per-gun elevation and direct-hit damage require the separately installed Offhangar2 {0} multi-barrel runtime candidate package; in-game validation is pending.",
+        "ru": "\nМногоствольная установка: параметры отдельных орудий упакованы; углы возвышения и урон от прямых попаданий для каждого орудия требуют отдельно установленного пакета-кандидата Offhangar2 {0} для многоствольной работы; проверка в игре ещё не выполнена.",
+        "fr": "\nMulti-canon : les paramètres par canon sont fournis ; l’élévation et les dégâts des tirs directs par canon nécessitent un paquet d’exécution multi-canon Offhangar2 {0} installé séparément ; la validation en jeu est encore requise."
+      }
+    },
+    {
+      "segments": [
+        " 等 ",
+        " 处"
+      ],
+      "translations": {
+        "en": " etc. ({0} locations)",
+        "ru": " и т. д. ({0} мест)",
+        "fr": " etc. ({0} endroits)"
+      }
+    },
+    {
+      "segments": [
+        "总进度：",
+        "%\n舱盖打开：",
+        "% · 本体放下：",
+        "%\n单程 ",
+        " 秒 · 端点：",
+        ""
+      ],
+      "translations": {
+        "en": "Total progress: {0}%\nHatch open: {1}% · Main body lowered: {2}%\nOne-way: {3} s · Endpoint: {4}",
+        "ru": "Общий прогресс: {0}%\nЛюк открыт: {1}% · Корпус опущен: {2}%\nВ одну сторону: {3} с · Крайняя точка: {4}",
+        "fr": "Progression totale : {0}%\nÉcoutille ouverte : {1}% · Coque abaissée : {2}%\nAller simple : {3} s · Point extrême : {4}"
+      }
+    },
+    {
+      "segments": [
+        "船舶帆布 · ",
+        " v",
+        ""
+      ],
+      "translations": {
+        "en": "Ship sail cloth · {0} v{1}",
+        "ru": "Корабельная парусина · {0} v{1}",
+        "fr": "Tissu de voile du navire · {0} v{1}"
+      }
+    }
+  ]
+}

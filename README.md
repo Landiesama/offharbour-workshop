@@ -1,51 +1,84 @@
 # WoT Vehicle Workshop
 
-A standalone Windows desktop workshop for creating, customising and packaging vehicles for the WoT offline client. No Blender required.
+**Open-source source code, release packages, and technical manuals for the WoT Vehicle Workshop.**
 
-**Downloads and release notes live in [Releases](https://github.com/Landiesama/offharbour-workshop/releases/latest).**
+A standalone Windows desktop workshop for creating, customizing, and packaging add-on vehicles for the World of Tanks **2.3.1.2 offline** client. No Blender required.
 
-## What you can do
+- **[Workshop releases](https://github.com/Landiesama/offharbour-workshop/releases/tag/v20261230)**
+- **[TAP 2.0 release](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0)**
+- **[Bilingual technical manuals](docs/manuals/README.md)**
+- **[Chinese README](README_ZH.md)**
 
-- **Build vehicles from parts.** Start from components already in the game or import your own 3D models. Keep parts, materials and textures, arrange assemblies, adjust pivots and positions, mirror parts and organise everything in a clear scene hierarchy.
-- **Equip and tune weapons.** Set up one or several turrets and guns, muzzles, traverse and elevation limits, reload times and control roles. Preview turret and gun movement, then include multi-gun setups in your export.
-- **Shape armour and collision.** Mark armour face by face, work with collision and protection data together, and rebuild the armour of an existing vehicle for supported clients.
-- **Tune mobility.** Configure chassis, tracks, wheels and mobility settings, preview the vehicle's movement and prepare the matching game data.
-- **Control appearance.** Assign and convert textures for vehicle materials, build track textures and preview them inside the workbench.
-- **Register new vehicles.** Create a new vehicle from a host vehicle, generate its definitions, component entries and icons, and keep the original vehicle registry intact.
-- **Crew and internal modules.** Place crew members and internal modules and bind them to follow the hull, turret or gun they belong to.
-- **Ships and aircraft.** The Ship Workshop covers hulls and mounts, sailing and buoyancy, naval weapons, armour, crew and internal modules, with a live sail deployment preview. The Aircraft Workshop covers helicopters and fixed-wing aircraft, including rotors, flight controls, landing gear and control-surface previews.
-- **Package your work.** Save complete projects, review the result with built-in checks and export ready-to-install packages. Simple vehicles can go out as a single mod package; more complex weapon setups can include the supporting files they need.
+## Releases
 
-## A smoother modding workflow
+| Release | Contents |
+|---|---|
+| [WoT Vehicle Workshop 2026-12-30](https://github.com/Landiesama/offharbour-workshop/releases/tag/v20261230) | Tool ZIP for Windows x64, checkpoint/self-check files, and the Chinese/English technical manuals |
+| [TAP 2.0.0 "Three Services United"](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0) | Consolidated TAP 2.0 complete installation package, documentation and checksums |
 
-- Save and reopen projects with their settings and textures intact; undo and redo while you work.
-- Inspect official packages, browse their contents and unpack only the assets you need.
-- Manage installed mods: split combined packages, remove vehicle packages and check for package conflicts.
-- Use the built-in checks to catch problems before exporting.
-- Choose your own WoT client folder. The Workshop remembers it and checks for the two bundled prerequisite mods automatically, installing them if they are missing.
-- Use the whole interface in Simplified Chinese, English, Русский or Français; menus, dialogs, lists and common messages are localised.
+The source for the project is on the `main` branch. A frozen source snapshot for the 2026-12-30 Workshop is tagged [`source-20261230`](https://github.com/Landiesama/offharbour-workshop/tree/source-20261230). The TAP 2.0 tag also carries the archived TAP release-engineering scripts and public TAP documentation.
 
-## Download and install
+## What the Workshop does
 
-1. Open the [latest release](https://github.com/Landiesama/offharbour-workshop/releases/latest).
-2. Download `WoT_Workshop_20261230_Tool.zip` and verify it against `SHA256SUMS.txt` if you wish.
-3. Extract the ZIP and run `WoT_Workshop_20261230/WoT_Workshop_20261230.exe`.
-4. Choose your interface language on first launch.
-5. Open the Vehicle tab and select your WoT client folder. Missing prerequisite mods are installed automatically.
+- **Build vehicles from parts.** Start from existing game components or import your own 3D models; keep parts, materials and textures, arrange assemblies, adjust pivots and organize the scene hierarchy.
+- **Equip and tune weapons.** Set up one or several turrets and guns, muzzles, traverse/elevation limits, reload times and control roles; preview motion and include multi-gun configurations in exports.
+- **Shape armor and collision.** Mark armor face by face, work with protection data, and rebuild armor for supported clients.
+- **Tune mobility.** Configure chassis, tracks, wheels and mobility parameters and preview movement.
+- **Control appearance.** Assign and convert vehicle textures, build track textures and preview materials.
+- **Register new vehicles.** Create independent vehicle IDs, definitions, component entries and icons while keeping the original vehicle registry intact.
+- **Crew and internal modules.** Place crew and internal modules and bind them to follow their hull, turret or gun.
+- **Ships and aircraft.** Ship Workshop (hull/mounts, sailing/buoyancy, naval weapons, armor, crew/modules) and Aircraft Workshop (helicopters, fixed-wing aircraft, rotors, flight controls, landing gear).
+- **Package your work.** Save complete projects, review them with built-in checks and export installable packages.
 
-## Good to know
+## Source and build
 
-- Standalone Windows application — no Blender required.
-- It is an assembly and packaging tool, not a 3D sculpting tool. Bring finished models or use existing game parts.
-- Exports are written as new packages and do not replace your existing files.
-- Always test new vehicles in your own client. The built-in checks are a guide, not a substitute for in-game verification.
+The repository includes the application, the 179-file test suite, the release/builder tooling, bundled prerequisite mods, and the source-build dependencies under `核心工具与脚本/`.
+
+```powershell
+py -3.11 -m pip install -r tank_workshop/requirements.txt
+py -3.11 -m tank_workshop.app
+```
+
+Or run `启动坦克工坊.cmd`. The detailed source layout, test and build commands are in [docs/Developer_Guide.md](docs/Developer_Guide.md).
+
+Key paths:
+
+| Path | Contents |
+|---|---|
+| `tank_workshop/` | 180 Python source files, UI, exporters, tests helpers and engineering notes |
+| `tests/` | 179 test files |
+| `tools/` | Release builder, translator, launcher, audio helpers |
+| `tap2.0/build/` | Archival TAP 2.0 release-engineering scripts |
+| `docs/` | Manuals, TAP 2.0 documentation, release notes and guides |
 
 ## Documentation
 
+- [Technical manuals — Chinese and English](docs/manuals/README.md) (PDF, DOCX and Markdown).
 - [Tool introduction](docs/Tool_Introduction_EN.md)
-- [Release notes](docs/Release_Notes_EN.md)
-- [Checksums](docs/SHA256SUMS.txt)
+- [Release notes 2026-12-30](docs/Release_Notes_EN.md) · [中文发布说明](docs/Release_Notes_ZH.md)
+- [TAP 2.0 installation guide](docs/TAP_2.0_Installation_ZH-EN.md)
+- [TAP 2.0 changelog](docs/TAP_2.0_Changelog_ZH-EN.md)
+- [TAP 2.0 vehicle inventory](docs/TAP_2.0_Vehicles_ZH-EN.md)
+- [TAP 2.0 overview and build-script notes](tap2.0/README.md)
+- [Developer guide](docs/Developer_Guide.md)
 
----
+## TAP 2.0 release
 
-*This repository hosts the public releases and documentation for the WoT Vehicle Workshop.*
+TAP 2.0 "Three Services United" consolidates 15 legacy packages and 150 active loose overlays into one `TankAddonPack_2.0.wotmod` with 18,926 resources. The complete installation package is available from the [TAP 2.0.0 release](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0):
+
+- `TAP_2.0_完整安装包_2.3.1.2.zip` — 812,546,620 bytes
+- SHA-256: `86c050dc9f49d3dd60b84185d036cbc09c9c7dd83380f9b592905f3a2c2df275`
+
+The package contains the main mod, the three interface API packages, the offline runtime and related resources. It contains no `account.dat`, passwords or save data. See the [installation guide](docs/TAP_2.0_Installation_ZH-EN.md) before installing and back up the client first.
+
+## Good to know
+
+- Standalone Windows application; no Blender required.
+- It is an assembly and packaging tool, not a 3D sculpting tool.
+- Exports are written as new packages and do not replace existing files.
+- Always test new vehicles in your own client; built-in checks are a guide, not a substitute for in-game verification.
+- TAP 2.0 is an aggregate of third-party add-on content. The MIT license covers original Workshop and release-engineering source; third-party components keep their own terms. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## License
+
+Original source code, tests, build scripts and documentation are released under the [MIT License](LICENSE). Third-party tools, runtimes and add-on content remain subject to their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

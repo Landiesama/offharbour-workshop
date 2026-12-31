@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "tests": 17,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 0.603,
+  "command": "py -3.11 -m unittest tests.test_workshop_internal_modules tests.test_workshop_internal_module_frames tests.test_workshop_weapons -v",
+  "real_project_dialog_acceptance": "dialog_acceptance.json",
+  "independent_new_tests": 9,
+  "qt_mode": "offscreen",
+  "opengl_rendering_certified": false,
+  "live_package_sha256": "d6e2cc26f45d02df0c56574d638bb74ecedada06485adcff8543aa1afdc56a22",
+  "live_package_unchanged": true,
+  "client_writes": false
+}

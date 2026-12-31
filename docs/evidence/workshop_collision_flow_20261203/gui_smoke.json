@@ -1,0 +1,15 @@
+{
+  "status": "PASS_QT_COLLISION_ROUTE_SMOKE",
+  "controls": {
+    "bind_collision_geometry_recipe": "绑定完整三分支物理输入",
+    "export_complete_collision_package": "导出碰撞修补（合入现有车包）"
+  },
+  "cancel_keeps_settings": true,
+  "recipe_binding_marks_dirty": true,
+  "review_can_export": true,
+  "review_shortcut": "导出碰撞修补单包",
+  "review_cancel_keeps_settings": true,
+  "no_game_writes": true,
+  "no_project_saved": true,
+  "scope": "offscreen Qt route/transaction smoke; no rendered viewport or game runtime assertion"
+}

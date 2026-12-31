@@ -1,0 +1,3562 @@
+{
+  "root_type": "dict",
+  "top_keys": [
+    "format",
+    "nodes",
+    "meshes",
+    "materials",
+    "settings"
+  ],
+  "data": {
+    "format": 1,
+    "nodes": [
+      {
+        "name": "Hull_Main_车体主壳 [hull]",
+        "uuid": "2d888cb812d64470a6a49c7398214d24",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "b5e99de923084d85a8383e60f5df36c7"
+      },
+      {
+        "name": "Hull_Main_车体主壳 [plate]",
+        "uuid": "f294a82698b1469cb78158e0086d1fa6",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "ecde3ff3ba71413abd087ad617d4546f"
+      },
+      {
+        "name": "Turret_Main_炮塔主壳 [turret]",
+        "uuid": "0912168b82704e859e06a346333b5c9b",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "turret",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "79a94b0688854d878d10d9781a0b2dc1"
+      },
+      {
+        "name": "Hull_Commander_车体舱盖 [hull]",
+        "uuid": "b7a76aa33aff4afcb9635e8cf66310f9",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "3b03cf94067b4ecf9695c153babeac48"
+      },
+      {
+        "name": "Hull_Main_车体主壳.001 [hull]",
+        "uuid": "954d1bdfe10143b68716633f719f0ff8",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "a6b83f5c5a264f28bac49100f5b3213a"
+      },
+      {
+        "name": "Hull_Main_车体主壳.002 [plate]",
+        "uuid": "bf6bb82b95df43c39ec4a4e724e409bf",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "d4c93bca558d43a2926e8605db9805c6"
+      },
+      {
+        "name": "Hull_Main_车体主壳.003 [hull]",
+        "uuid": "d66ccc25c82441e8824b6aed20a9b4f8",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "5607a0d474f74895b1f5be31d12b0d59"
+      },
+      {
+        "name": "Hull_Main_车体主壳.004 [hull]",
+        "uuid": "88dbf0f3240749e0abaed3c2fe783200",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "hull",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "b58b203af1b04ae1a86c10a89a4d7f4c"
+      },
+      {
+        "name": "Turret_Main_炮塔主壳.001 [turret]",
+        "uuid": "33dd8be1d12c4777b057617df703748c",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "turret",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "8fe41a2b9bfc4a3daf79e7581b43bce7"
+      },
+      {
+        "name": "Turret_Main_炮塔主壳.002 [turret]",
+        "uuid": "3daa96fe920e45f49ff553c2b94d3ee1",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "turret",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "87a4bc4622da40d29757911157003049"
+      },
+      {
+        "name": "Turret_Main_炮塔主壳.003 [turret]",
+        "uuid": "3f72061f5438441f887e40b3a888e481",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "turret",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "5da6db10d43346769d2bb00ef080eafc"
+      },
+      {
+        "name": "Turret_Hatch_炮塔舱盖.001 [turret]",
+        "uuid": "cbe194e8e50443cb8f37e8e212cd5ad7",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "turret",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "b7c242f4143c414badcf8c68d608a4b9"
+      },
+      {
+        "name": "Gun_Mantlet_炮盾 [gun]",
+        "uuid": "454c0809bd5f417289959faa4e89a643",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "gun",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "880bea9ce8434c8e817af0f7d97c030b"
+      },
+      {
+        "name": "Gun_Barrel_八边炮管 [gun]",
+        "uuid": "a333c57894594bd6bc48915bb82dd7ff",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "gun",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "39aa54d1055a4e2fb8f1a21e67af2885"
+      },
+      {
+        "name": "Track_L_履带轮廓_非装甲 [track]",
+        "uuid": "1683f58996d748f0ada9cf93de5c74c8",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "chassis",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "eafce181804e4ff48c7f7b44bb94929b"
+      },
+      {
+        "name": "Track_R_履带轮廓_非装甲 [track]",
+        "uuid": "702e194910f345738230ecca7720fa90",
+        "parent": null,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "role": "chassis",
+        "visible": true,
+        "settings": {},
+        "mesh_id": "5c7dcb42864a4cd783e80c4635506cf2"
+      }
+    ],
+    "meshes": [
+      {
+        "id": "b5e99de923084d85a8383e60f5df36c7",
+        "name": "Hull_Main_车体主壳",
+        "material": "ZBD86_armor_triangulated:hull:237fa6"
+      },
+      {
+        "id": "ecde3ff3ba71413abd087ad617d4546f",
+        "name": "Hull_Main_车体主壳",
+        "material": "ZBD86_armor_triangulated:plate:e7778e"
+      },
+      {
+        "id": "79a94b0688854d878d10d9781a0b2dc1",
+        "name": "Turret_Main_炮塔主壳",
+        "material": "ZBD86_armor_triangulated:turret:36e4e6"
+      },
+      {
+        "id": "3b03cf94067b4ecf9695c153babeac48",
+        "name": "Hull_Commander_车体舱盖",
+        "material": "ZBD86_armor_triangulated:hull:237fa6"
+      },
+      {
+        "id": "a6b83f5c5a264f28bac49100f5b3213a",
+        "name": "Hull_Main_车体主壳.001",
+        "material": "ZBD86_armor_triangulated:hull:237fa6"
+      },
+      {
+        "id": "d4c93bca558d43a2926e8605db9805c6",
+        "name": "Hull_Main_车体主壳.002",
+        "material": "ZBD86_armor_triangulated:plate:e7778e"
+      },
+      {
+        "id": "5607a0d474f74895b1f5be31d12b0d59",
+        "name": "Hull_Main_车体主壳.003",
+        "material": "ZBD86_armor_triangulated:hull:237fa6"
+      },
+      {
+        "id": "b58b203af1b04ae1a86c10a89a4d7f4c",
+        "name": "Hull_Main_车体主壳.004",
+        "material": "ZBD86_armor_triangulated:hull:237fa6"
+      },
+      {
+        "id": "8fe41a2b9bfc4a3daf79e7581b43bce7",
+        "name": "Turret_Main_炮塔主壳.001",
+        "material": "ZBD86_armor_triangulated:turret:36e4e6"
+      },
+      {
+        "id": "87a4bc4622da40d29757911157003049",
+        "name": "Turret_Main_炮塔主壳.002",
+        "material": "ZBD86_armor_triangulated:turret:36e4e6"
+      },
+      {
+        "id": "5da6db10d43346769d2bb00ef080eafc",
+        "name": "Turret_Main_炮塔主壳.003",
+        "material": "ZBD86_armor_triangulated:turret:36e4e6"
+      },
+      {
+        "id": "b7c242f4143c414badcf8c68d608a4b9",
+        "name": "Turret_Hatch_炮塔舱盖.001",
+        "material": "ZBD86_armor_triangulated:turret:36e4e6"
+      },
+      {
+        "id": "880bea9ce8434c8e817af0f7d97c030b",
+        "name": "Gun_Mantlet_炮盾",
+        "material": "ZBD86_armor_triangulated:gun:d31e81"
+      },
+      {
+        "id": "39aa54d1055a4e2fb8f1a21e67af2885",
+        "name": "Gun_Barrel_八边炮管",
+        "material": "ZBD86_armor_triangulated:gun:d31e81"
+      },
+      {
+        "id": "eafce181804e4ff48c7f7b44bb94929b",
+        "name": "Track_L_履带轮廓_非装甲",
+        "material": "ZBD86_armor_triangulated:track:3c51ef"
+      },
+      {
+        "id": "5c7dcb42864a4cd783e80c4635506cf2",
+        "name": "Track_R_履带轮廓_非装甲",
+        "material": "ZBD86_armor_triangulated:track:3c51ef"
+      }
+    ],
+    "materials": [
+      {
+        "name": "ZBD86_armor_triangulated:gun:d31e81",
+        "diffuse": [
+          0.65,
+          0.44,
+          0.24
+        ],
+        "diffuse_map": "",
+        "properties": {
+          "Ns": "360.000000",
+          "Ka": "1.000000 1.000000 1.000000",
+          "Ks": "0.500000 0.500000 0.500000",
+          "Ke": "0.000000 0.000000 0.000000",
+          "Ni": "1.000000",
+          "d": "1.000000",
+          "illum": "2"
+        }
+      },
+      {
+        "name": "ZBD86_armor_triangulated:hull:237fa6",
+        "diffuse": [
+          0.29,
+          0.46,
+          0.52
+        ],
+        "diffuse_map": "",
+        "properties": {
+          "Ns": "360.000000",
+          "Ka": "1.000000 1.000000 1.000000",
+          "Ks": "0.500000 0.500000 0.500000",
+          "Ke": "0.000000 0.000000 0.000000",
+          "Ni": "1.000000",
+          "d": "1.000000",
+          "illum": "2"
+        }
+      },
+      {
+        "name": "ZBD86_armor_triangulated:plate:e7778e",
+        "diffuse": [
+          0.38,
+          0.55,
+          0.6
+        ],
+        "diffuse_map": "",
+        "properties": {
+          "Ns": "360.000000",
+          "Ka": "1.000000 1.000000 1.000000",
+          "Ks": "0.500000 0.500000 0.500000",
+          "Ke": "0.000000 0.000000 0.000000",
+          "Ni": "1.000000",
+          "d": "1.000000",
+          "illum": "2"
+        }
+      },
+      {
+        "name": "ZBD86_armor_triangulated:track:3c51ef",
+        "diffuse": [
+          0.16,
+          0.19,
+          0.22
+        ],
+        "diffuse_map": "",
+        "properties": {
+          "Ns": "360.000000",
+          "Ka": "1.000000 1.000000 1.000000",
+          "Ks": "0.500000 0.500000 0.500000",
+          "Ke": "0.000000 0.000000 0.000000",
+          "Ni": "1.000000",
+          "d": "1.000000",
+          "illum": "2"
+        }
+      },
+      {
+        "name": "ZBD86_armor_triangulated:turret:36e4e6",
+        "diffuse": [
+          0.43,
+          0.58,
+          0.36
+        ],
+        "diffuse_map": "",
+        "properties": {
+          "Ns": "360.000000",
+          "Ka": "1.000000 1.000000 1.000000",
+          "Ks": "0.500000 0.500000 0.500000",
+          "Ke": "0.000000 0.000000 0.000000",
+          "Ni": "1.000000",
+          "d": "1.000000",
+          "illum": "2"
+        }
+      }
+    ],
+    "settings": {
+      "armor_surfaces": [
+        {
+          "id": "collision_obj:d319c693b8a942859a137aab4922ddd2",
+          "name": "Hull_Main_车体主壳 [hull]",
+          "material_ids": {
+            "count": 48,
+            "first_entries": [
+              null,
+              null,
+              null
+            ]
+          },
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Main_车体主壳",
+          "classification_source": "editor_default",
+          "face_behaviors": {
+            "count": 48,
+            "first_entries": [
+              {
+                "vehicle_hp_damage": true,
+                "module_damage": false,
+                "collidable": true,
+                "module_kind": null
+              },
+              {
+                "vehicle_hp_damage": true,
+                "module_damage": false,
+                "collidable": true,
+                "module_kind": null
+              },
+              {
+                "vehicle_hp_damage": true,
+                "module_damage": false,
+                "collidable": true,
+                "module_kind": null
+              }
+            ]
+          },
+          "plate_ids": {
+            "count": 48,
+            "first_entries": [
+              "collision_obj:d319c693b8a942859a137aab4922ddd2:plate-0",
+              "collision_obj:d319c693b8a942859a137aab4922ddd2:plate-0",
+              "collision_obj:d319c693b8a942859a137aab4922ddd2:plate-2"
+            ]
+          }
+        },
+        {
+          "id": "collision_obj:2559360829b44e2ba9fc410613dace90",
+          "name": "Hull_Main_车体主壳 [plate]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Main_车体主壳",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-0",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-0",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-0",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-0",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-4",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-5",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-6",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-7",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-8",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-9",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-10",
+            "collision_obj:2559360829b44e2ba9fc410613dace90:plate-11"
+          ]
+        },
+        {
+          "id": "collision_obj:e279e8e094ec4731afccc6e01501c1b1",
+          "name": "Turret_Main_炮塔主壳 [turret]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "turret",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Turret_Main_炮塔主壳",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-0",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-10",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-11",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-12",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-13",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-14",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-15",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-16",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-17",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-18",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-19",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-20",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-21",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-22",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-23",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-24",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-25",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-26",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-27",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-28",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-29",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-30",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-31",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-32",
+            "collision_obj:e279e8e094ec4731afccc6e01501c1b1:plate-33"
+          ]
+        },
+        {
+          "id": "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d",
+          "name": "Hull_Commander_车体舱盖 [hull]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Commander_车体舱盖",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-0",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-0",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-0",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-0",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-0",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-0",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-6",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-6",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-6",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-6",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-6",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-6",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-12",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-12",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-14",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-14",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-16",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-16",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-18",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-18",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-20",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-20",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-22",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-22",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-24",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-24",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-26",
+            "collision_obj:9ce9c7b4a59240cb95a20f79a9fea75d:plate-26"
+          ]
+        },
+        {
+          "id": "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e",
+          "name": "Hull_Main_车体主壳.001 [hull]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Main_车体主壳.001",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-0",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-8",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-8",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-10",
+            "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e:plate-10"
+          ]
+        },
+        {
+          "id": "collision_obj:4d56b27fe916481f9d24287cae7718dd",
+          "name": "Hull_Main_车体主壳.002 [plate]",
+          "material_ids": {
+            "count": 48,
+            "first_entries": [
+              null,
+              null,
+              null
+            ]
+          },
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Main_车体主壳.002",
+          "classification_source": "editor_default",
+          "face_behaviors": {
+            "count": 48,
+            "first_entries": [
+              {
+                "vehicle_hp_damage": true,
+                "module_damage": false,
+                "collidable": true,
+                "module_kind": null
+              },
+              {
+                "vehicle_hp_damage": true,
+                "module_damage": false,
+                "collidable": true,
+                "module_kind": null
+              },
+              {
+                "vehicle_hp_damage": true,
+                "module_damage": false,
+                "collidable": true,
+                "module_kind": null
+              }
+            ]
+          },
+          "plate_ids": {
+            "count": 48,
+            "first_entries": [
+              "collision_obj:4d56b27fe916481f9d24287cae7718dd:plate-0",
+              "collision_obj:4d56b27fe916481f9d24287cae7718dd:plate-0",
+              "collision_obj:4d56b27fe916481f9d24287cae7718dd:plate-2"
+            ]
+          }
+        },
+        {
+          "id": "collision_obj:d2103ad3e2104bca816fb49d2b42c87c",
+          "name": "Hull_Main_车体主壳.003 [hull]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Main_车体主壳.003",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-0",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-8",
+            "collision_obj:d2103ad3e2104bca816fb49d2b42c87c:plate-8"
+          ]
+        },
+        {
+          "id": "collision_obj:9282f2d6037d4c6da3139915fe3a964b",
+          "name": "Hull_Main_车体主壳.004 [hull]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "hull",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Hull_Main_车体主壳.004",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:9282f2d6037d4c6da3139915fe3a964b:plate-0",
+            "collision_obj:9282f2d6037d4c6da3139915fe3a964b:plate-0",
+            "collision_obj:9282f2d6037d4c6da3139915fe3a964b:plate-0",
+            "collision_obj:9282f2d6037d4c6da3139915fe3a964b:plate-0",
+            "collision_obj:9282f2d6037d4c6da3139915fe3a964b:plate-0",
+            "collision_obj:9282f2d6037d4c6da3139915fe3a964b:plate-0"
+          ]
+        },
+        {
+          "id": "collision_obj:c9d022d2bddd428eb30ea9aec4167451",
+          "name": "Turret_Main_炮塔主壳.001 [turret]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "turret",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Turret_Main_炮塔主壳.001",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-0",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-1",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-2",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-3",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-4",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-5",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-6",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-7",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-8",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-9",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-10",
+            "collision_obj:c9d022d2bddd428eb30ea9aec4167451:plate-11"
+          ]
+        },
+        {
+          "id": "collision_obj:c8838ab0a46640768241f3a5054f5c0d",
+          "name": "Turret_Main_炮塔主壳.002 [turret]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "turret",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Turret_Main_炮塔主壳.002",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-0",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-1",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-2",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-3",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-4",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-5",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-6",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-7",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-8",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-9",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-10",
+            "collision_obj:c8838ab0a46640768241f3a5054f5c0d:plate-11"
+          ]
+        },
+        {
+          "id": "collision_obj:efd57bd3e79743318efd5a507185f35d",
+          "name": "Turret_Main_炮塔主壳.003 [turret]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "turret",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Turret_Main_炮塔主壳.003",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0",
+            "collision_obj:efd57bd3e79743318efd5a507185f35d:plate-0"
+          ]
+        },
+        {
+          "id": "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5",
+          "name": "Turret_Hatch_炮塔舱盖.001 [turret]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "turret",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Turret_Hatch_炮塔舱盖.001",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-0",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-0",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-0",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-0",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-0",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-0",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-6",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-6",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-6",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-6",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-6",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-6",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-12",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-12",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-14",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-14",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-16",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-16",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-18",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-18",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-20",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-20",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-22",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-22",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-24",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-24",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-26",
+            "collision_obj:716d56bfa3504b8e8a2d3eaa36a9a5b5:plate-26"
+          ]
+        },
+        {
+          "id": "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2",
+          "name": "Gun_Mantlet_炮盾 [gun]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "gun",
+          "category": "armor",
+          "module_kind": null,
+          "part_name": "Gun_Mantlet_炮盾",
+          "classification_source": "editor_default",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": true,
+              "module_damage": false,
+              "collidable": true,
+              "module_kind": null
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": ""
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-0",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-0",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-2",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-2",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-4",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-4",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-6",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-6",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-8",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-8",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-10",
+            "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2:plate-10"
+          ]
+        },
+        {
+          "id": "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02",
+          "name": "Gun_Barrel_八边炮管 [gun]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "gun",
+          "category": "special_module",
+          "module_kind": "gun",
+          "part_name": "Gun_Barrel_八边炮管",
+          "classification_source": "existing_explicit_special_module",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "gun"
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-0",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-0",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-0",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-0",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-0",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-0",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-6",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-6",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-6",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-6",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-6",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-6",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-12",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-12",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-14",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-14",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-16",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-16",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-18",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-18",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-20",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-20",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-22",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-22",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-24",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-24",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-26",
+            "collision_obj:7bce406d8cd94d0fa82a5f44fb0d3b02:plate-26"
+          ]
+        },
+        {
+          "id": "collision_obj:c44100b59258411c9a6caefdc92033e9",
+          "name": "Track_L_履带轮廓_非装甲 [track]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "chassis",
+          "category": "special_module",
+          "module_kind": "track_left",
+          "part_name": "Track_L_履带轮廓_非装甲",
+          "classification_source": "existing_explicit_special_module",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_left"
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-0",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-0",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-0",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-0",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-0",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-0",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-6",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-6",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-6",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-6",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-6",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-6",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-12",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-12",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-14",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-14",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-16",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-16",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-18",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-18",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-20",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-20",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-22",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-22",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-24",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-24",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-26",
+            "collision_obj:c44100b59258411c9a6caefdc92033e9:plate-26"
+          ]
+        },
+        {
+          "id": "collision_obj:5dc58e363df7415986e6b146bb7c80fa",
+          "name": "Track_R_履带轮廓_非装甲 [track]",
+          "material_ids": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "visible": true,
+          "provenance": "collision_obj",
+          "source": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_triangulated.obj",
+          "role": "chassis",
+          "category": "special_module",
+          "module_kind": "track_right",
+          "part_name": "Track_R_履带轮廓_非装甲",
+          "classification_source": "existing_explicit_special_module",
+          "face_behaviors": [
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            },
+            {
+              "vehicle_hp_damage": false,
+              "module_damage": true,
+              "collidable": true,
+              "module_kind": "track_right"
+            }
+          ],
+          "plate_ids": [
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-0",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-0",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-0",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-0",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-0",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-0",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-6",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-6",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-6",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-6",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-6",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-6",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-12",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-12",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-14",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-14",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-16",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-16",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-18",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-18",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-20",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-20",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-22",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-22",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-24",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-24",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-26",
+            "collision_obj:5dc58e363df7415986e6b146bb7c80fa:plate-26"
+          ]
+        }
+      ],
+      "armor_design": {
+        "schema": 1,
+        "overrides": {
+          "collision_obj:4fa4cb204696402c8c7d4e3cb6af4eb2": {
+            "5": {
+              "armor_type": "special_module"
+            },
+            "11": {
+              "armor_type": "special_module"
+            },
+            "8": {
+              "armor_type": "special_module"
+            },
+            "4": {
+              "armor_type": "special_module"
+            },
+            "7": {
+              "armor_type": "special_module"
+            },
+            "10": {
+              "armor_type": "special_module"
+            },
+            "6": {
+              "armor_type": "special_module"
+            },
+            "3": {
+              "armor_type": "special_module"
+            },
+            "9": {
+              "armor_type": "special_module"
+            },
+            "2": {
+              "armor_type": "special_module"
+            }
+          },
+          "collision_obj:6d8538dd67bc44cfbe8f06121163eb0e": {
+            "11": {
+              "armor_type": "armor"
+            },
+            "1": {
+              "armor_type": "armor"
+            },
+            "4": {
+              "armor_type": "armor"
+            },
+            "10": {
+              "armor_type": "armor"
+            },
+            "7": {
+              "armor_type": "armor"
+            },
+            "3": {
+              "armor_type": "armor"
+            },
+            "0": {
+              "armor_type": "armor"
+            },
+            "6": {
+              "armor_type": "armor"
+            },
+            "9": {
+              "armor_type": "armor"
+            },
+            "5": {
+              "armor_type": "armor"
+            },
+            "2": {
+              "armor_type": "armor"
+            },
+            "8": {
+              "armor_type": "armor"
+            }
+          },
+          "collision_obj:c9d022d2bddd428eb30ea9aec4167451": {
+            "2": {
+              "armor_type": "armor"
+            },
+            "8": {
+              "armor_type": "armor"
+            },
+            "5": {
+              "armor_type": "armor"
+            },
+            "11": {
+              "armor_type": "armor"
+            },
+            "1": {
+              "armor_type": "armor"
+            },
+            "4": {
+              "armor_type": "armor"
+            },
+            "7": {
+              "armor_type": "armor"
+            },
+            "3": {
+              "armor_type": "armor"
+            },
+            "10": {
+              "armor_type": "armor"
+            },
+            "0": {
+              "armor_type": "armor"
+            },
+            "6": {
+              "armor_type": "armor"
+            },
+            "9": {
+              "armor_type": "armor"
+            }
+          }
+        }
+      },
+      "armor_native_enabled": false,
+      "workflow_stage": "armor_done",
+      "workbench_category": "tank",
+      "model_source": "obj",
+      "external_model_import": true,
+      "vehicle": {
+        "nation": "china",
+        "name": "Ch_ZBD86A",
+        "display_name": "ZBD-86 装甲编辑"
+      },
+      "client": {
+        "root": "H:\\WOT_DEV",
+        "version": "2.3.1.2",
+        "host": "Ch17_WZ131_1_WZ132"
+      },
+      "armor_edit_source": {
+        "source": "C:\\Users\\Asus\\Desktop\\ZBD86_armor_blockout.obj",
+        "sha256": "8e45fee02756cec00411ba84be3a180bd97b2d1ef65fe914c923e4351dbf5487",
+        "copied_obj": "G:\\Builders Workshop\\Game mods\\WOT\\模型制作\\ZBD86_装甲低模\\工坊厚度编辑\\ZBD86_armor_blockout.obj",
+        "default_thickness_mm": 50.0,
+        "classification": "barrel and tracks external modules; mantlet and all other armor 50mm"
+      }
+    }
+  }
+}

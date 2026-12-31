@@ -3,7 +3,7 @@
 A standalone Windows desktop tool for assembling, reviewing and exporting WoT vehicle projects across the Tank, Aircraft and Ship workbenches. No Blender required.
 
 **Changes in this release**
-• Completed the UI localisation: the Tank, Aircraft and Ship workbenches, menus, dialogs, lists and common messages are now translated into English, Русский and Français; Simplified Chinese remains available.
+• Completed the UI localization: the Tank, Aircraft and Ship workbenches, menus, dialogs, lists and common messages are now translated into English, Русский and Français; Simplified Chinese remains available.
 • Added a generated translation catalogue for 2,714 interface strings and 177 message templates, with an 183-entry terminology glossary and manual corrections for the main menus, window titles and common panels.
 • Translation now covers Qt-level widgets and standard dialogs: labels, buttons, combo boxes, lists, tree/table headers, tooltips, status messages, logs and file/input dialogs. Standard Qt buttons (OK/Cancel/Yes/No, etc.) follow the selected language.
 • Keeps the previous fixes: first-run language chooser, the language-selection startup fix, user-selected WoT client folder, and the two bundled prerequisite mods (nosecrettanks.wotmod, offline_limiter_remover.wotmod) installed automatically into `<client>\mods\<version>` when missing.

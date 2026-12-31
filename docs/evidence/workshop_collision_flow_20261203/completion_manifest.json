@@ -1,0 +1,78 @@
+﻿{
+    "status":  "COMPLETED_WORKSHOP_COLLISION_FLOW",
+    "source_hashes":  [
+                          {
+                              "path":  "tank_workshop/collision_workflow.py",
+                              "sha256":  "13ec7671cdf22afcda17cea839bcc2fcb2a229f5974c91bf22792567f8352f00"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_package.py",
+                              "sha256":  "7629dfbc28df628b559e5f58f990b2c0642b225da1d7e9a8cd5b23298954c645"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/__init__.py",
+                              "sha256":  "16f8ab76a1b3e0a699c04e66b5788c1d43957a9cd20eb49e6be6bb73f344b305"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/tagfile.py",
+                              "sha256":  "7e861459870acb662fdc24225b6084cdbf09b5e9f55a773a39d6362d3a414f0a"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/codec.py",
+                              "sha256":  "cd615128c6e8ea5b0d28e01994b2584b4d6daf5bd9c5f7d7cce5474c4c27679b"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/native.py",
+                              "sha256":  "36e5957b59774b39d8e21e6e5d621fca9cf84cb50c9b35234c085bfdafafe6ed"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/builder.py",
+                              "sha256":  "59935b25382e7e2b445979029d1a74f7adda88ce256aeb6f05b9435aef614d87"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/validation.py",
+                              "sha256":  "bab922fd58f6bdcc8a694aa876b28ca50c759a7024d87c064916a21c7806ca40"
+                          },
+                          {
+                              "path":  "tank_workshop/collision_geometry/solid.py",
+                              "sha256":  "76f2a153b6542dab37eed6f797af2ef5a8321121edb2f5345990f15bef3f1a58"
+                          },
+                          {
+                              "path":  "tank_workshop/app.py",
+                              "sha256":  "ac4721ff1768cd13bc3ba8bf9ce4dc75da896c06befc1757b3a358e393e3e510"
+                          },
+                          {
+                              "path":  "tank_workshop/armor_export.py",
+                              "sha256":  "d890c8f3dd189070e15712c74a46882bf096aae1b357420b59db7ff6cee4f86f"
+                          },
+                          {
+                              "path":  "tank_workshop/armor_native_export.py",
+                              "sha256":  "c8d46481071f8f913f7d68c9ce5c50aa30a9e165f2a51c4680e8abdf1fb526c1"
+                          },
+                          {
+                              "path":  "tank_workshop/design_workflow.py",
+                              "sha256":  "1a6410baaaf17a553c1baa4cd732edc2c731c96a41cd7f5460f72ada941657b7"
+                          },
+                          {
+                              "path":  "tank_workshop/tap.py",
+                              "sha256":  "e3878653c925b4215362ed3a5095607c8d69dfb0a8b918d4096a7bcaccbcd664"
+                          },
+                          {
+                              "path":  "tank_workshop/delivery.py",
+                              "sha256":  "b655e0efa4c66d31978ec974042bbf3b39dc39005e382b9a7dedf6804f8edea9"
+                          }
+                      ],
+    "regression_report":  "artifacts/workshop_collision_flow_20261203/regression_results.json",
+    "tests":  200,
+    "failures":  0,
+    "errors":  0,
+    "skipped":  0,
+    "geometry_replay":  "artifacts/workshop_collision_flow_20261203/final_replay/workflow_acceptance.json",
+    "gui_smoke":  "artifacts/workshop_collision_flow_20261203/gui_smoke.json",
+    "user_acceptance":  "artifacts/workshop_collision_flow_20261203/user_acceptance.json",
+    "project_sha256":  "184b4b2b4dd7d95e5523e921128ee6cdc836546dc508616fc133f9233d467a2a",
+    "live_sha256":  "d6e2cc26f45d02df0c56574d638bb74ecedada06485adcff8543aa1afdc56a22",
+    "live_unchanged":  true,
+    "project_unchanged":  true,
+    "deployment_performed":  false
+}

@@ -1,0 +1,59 @@
+{
+  "options": {
+    "hull": {
+      "label": "车体",
+      "role": "hull"
+    },
+    "component:chassis": {
+      "label": "底盘 · 组件挂点",
+      "role": "chassis"
+    },
+    "component:turret": {
+      "label": "炮塔 · 组件挂点",
+      "role": "turret"
+    },
+    "component:gun": {
+      "label": "火炮 · 组件挂点",
+      "role": "gun"
+    }
+  },
+  "status": "PASS",
+  "all_three_follow_turret_at_90_degrees": true,
+  "gun_pitch_does_not_move_turret_crew": true,
+  "driver_and_modules_stay_on_hull": true,
+  "preview_reset_preserves_world_positions": true,
+  "project_sha256": "c6404f68bc862c26a48805bbd56fc0090256bac8f94b7ae5443b9114a3364578",
+  "crew": {
+    "commander1": [
+      -0.036,
+      0.161,
+      -0.294
+    ],
+    "gunner1": [
+      0.373,
+      0.12,
+      0.008
+    ],
+    "driver1": [
+      0.5,
+      0.85,
+      0.9
+    ],
+    "loader1": [
+      -0.365,
+      0.13,
+      0.024
+    ]
+  },
+  "attachments": {
+    "module:ammoBay": "hull",
+    "module:engine": "hull",
+    "module:fuelTank": "hull",
+    "crew:commander1": "component:turret",
+    "crew:gunner1": "component:turret",
+    "crew:driver1": "hull",
+    "crew:loader1": "component:turret"
+  },
+  "cancel_and_preview_do_not_save_project": true,
+  "live_deployment_performed": false
+}

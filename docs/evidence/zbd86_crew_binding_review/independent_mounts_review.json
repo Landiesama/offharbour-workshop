@@ -1,0 +1,70 @@
+[
+  {
+    "kind": "own",
+    "logical_xml": "scripts/item_defs/vehicles/china/Ch_ZBD86A.xml",
+    "source": "mods/2.3.1.2/Ch_ZBD86A.wotmod",
+    "sha256": "f59f443d297c4a05193548ab1ddc81f47f1914b4c08dbf2dde90d87851045de3",
+    "origins": {
+      "chassis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hull": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "turret": [
+        0.0,
+        1.44,
+        -0.496
+      ],
+      "gun": [
+        0.0,
+        1.865,
+        0.30000000000000004
+      ]
+    },
+    "crew": [
+      "commander",
+      "gunner",
+      "driver",
+      "loader"
+    ]
+  },
+  {
+    "kind": "host",
+    "logical_xml": "scripts/item_defs/vehicles/china/Ch17_WZ131_1_WZ132.xml",
+    "source": "res/packages/scripts.pkg",
+    "sha256": "7987778ea0c4f19e3cf11d0be7429e95d9db2acbd23ecc3390356c40570cde1d",
+    "origins": {
+      "chassis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hull": [
+        0.0,
+        0.882831,
+        0.0
+      ],
+      "turret": [
+        0.0,
+        1.4471500000000002,
+        0.03787
+      ],
+      "gun": [
+        0.006523,
+        1.7193760000000002,
+        1.09643
+      ]
+    },
+    "crew": [
+      "commander",
+      "gunner",
+      "driver",
+      "loader"
+    ]
+  }
+]
