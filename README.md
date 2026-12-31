@@ -2,6 +2,8 @@
 
 **Open-source source code, release packages, and technical manuals for the WoT Vehicle Workshop.**
 
+**Author:** Landie Starryfly
+
 A standalone Windows desktop workshop for creating, customizing, and packaging add-on vehicles for the World of Tanks **2.3.1.2 offline** client. No Blender required.
 
 - **[Workshop releases](https://github.com/Landiesama/offharbour-workshop/releases/tag/v20261230)**

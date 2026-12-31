@@ -1,5 +1,7 @@
 # Technical manuals
 
+**Author:** Landie Starryfly
+
 Two paper-format editions of the WoT Vehicle Workshop technical manual are published here:
 
 | Edition | Pages | PDF | DOCX | Markdown |

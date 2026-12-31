@@ -2,6 +2,8 @@
 
 **WoT 载具工坊的完整开源代码、发布包与技术论文仓库。**
 
+**作者：Landie Starryfly**
+
 这是一个独立的 Windows 桌面工坊，用于制作、修改和打包 World of Tanks **2.3.1.2 离线客户端**的添加式载具，无需 Blender。
 
 - **[工坊发布页](https://github.com/Landiesama/offharbour-workshop/releases/tag/v20261230)**

@@ -5,6 +5,7 @@
 
 **Version**: 2026-12-30  
 **Baseline**: WoT 2.3.1.2 / offhangar2; WoT_Workshop_20261230 release  
+**Author**: Landie Starryfly  
 **Compiled by**: WoT Vehicle Workshop Documentation Group (workspace archive curation)  
 **Document ID**: WOT-WS-TM-20261230-EN  
 
@@ -1464,8 +1465,8 @@ The archived J-5 fixed-wing runtime sample designed and validated Python 2.7 mod
 
 #### Version 43: Speed Envelope, Airbrake, and 50 m Landing Gear
 
-- After actual liftoff, the normal flight airspeed lower limit is **110 km/h**; takeoff roll, ground taxi, and reversing retain the original ground physics; ground/obstacle contact is handled by the original contact.
-- 110–150 km/h (inclusive) enters low-speed sink with vertical speed fixed at **−2 m/s**; horizontal speed is filled up to the total airspeed; above 150 km/h, flight returns to the original airframe heading.
+- After actual liftoff, the normal flight airspeed lower limit is **110 km/h**; takeoff roll, ground taxi, and reversing retain the original ground physics; ground/obstacle collision is handled by the original contact handling.
+- The 110–150 km/h range (inclusive) enters low-speed sink with vertical speed fixed at **−2 m/s**; horizontal speed is filled up to the total airspeed; above 150 km/h, flight returns to the original airframe heading.
 - In the air, Ctrl lowers the throttle by 10 percentage points per second to 0; releasing and holding again engages AIR BRAKE; releasing Ctrl, pressing Space, or entering UI controls releases it; left/right Ctrl are the same input; ground negative-throttle reversing is retained.
 - Instantaneous braking deceleration is proportional to the amount by which speed exceeds 110 km/h:
   `dv/dt = -0.35 × (v - 110)` (v in km/h, time in seconds; integrated exponentially, frame-rate independent, approaching 110 without crossing the lower limit).

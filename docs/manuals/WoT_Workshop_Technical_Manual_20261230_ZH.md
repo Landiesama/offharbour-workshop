@@ -5,6 +5,7 @@
 
 **版本**：2026-12-30  
 **基线**：WoT 2.3.1.2 / offhangar2；WoT_Workshop_20261230 发行版  
+**作者**：Landie Starryfly  
 **编制**：WoT 载具工坊文档组（工作区归档整理）  
 **文档编号**：WOT-WS-TM-20261230  
 
