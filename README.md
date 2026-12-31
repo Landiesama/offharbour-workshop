@@ -23,13 +23,13 @@ A standalone Windows desktop workshop for creating, customising and packaging ve
 - Manage installed mods: split combined packages, remove vehicle packages and check for package conflicts.
 - Use the built-in checks to catch problems before exporting.
 - Choose your own WoT client folder. The Workshop remembers it and checks for the two bundled prerequisite mods automatically, installing them if they are missing.
-- Pick your language on first launch: Simplified Chinese, English, Русский or Français.
+- Use the whole interface in Simplified Chinese, English, Русский or Français; menus, dialogs, lists and common messages are localised.
 
 ## Download and install
 
 1. Open the [latest release](https://github.com/Landiesama/offharbour-workshop/releases/latest).
-2. Download `WoT_Workshop_20261216_r3_Tool.zip` and verify it against `SHA256SUMS.txt` if you wish.
-3. Extract the ZIP and run `WoT_Workshop_20261216_r3/WoT_Workshop_20261216_r3.exe`.
+2. Download `WoT_Workshop_20261230_Tool.zip` and verify it against `SHA256SUMS.txt` if you wish.
+3. Extract the ZIP and run `WoT_Workshop_20261230/WoT_Workshop_20261230.exe`.
 4. Choose your interface language on first launch.
 5. Open the Vehicle tab and select your WoT client folder. Missing prerequisite mods are installed automatically.
 

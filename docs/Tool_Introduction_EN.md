@@ -23,7 +23,7 @@ Whether you want to build an add-on vehicle from existing game parts, rebuild a 
 - Manage installed mods: split combined packages, remove vehicle packages and check for package conflicts.
 - Use the built-in checks to catch problems before exporting.
 - Choose your own WoT client folder. The Workshop remembers it and checks for the two bundled prerequisite mods automatically, installing them if they are missing.
-- Pick your language on first launch: Simplified Chinese, English, Русский or Français.
+- Use the whole interface in Simplified Chinese, English, Русский or Français; menus, dialogs, lists and common messages are localised.
 
 ## Good to know
 
