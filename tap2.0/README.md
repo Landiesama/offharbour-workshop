@@ -10,7 +10,7 @@ TAP 2.0 consolidates the former TAP 1.x add-on tank pack and the separately deli
 
 The complete installation package is attached to the [TAP 2.0.0 release](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0):
 
-- `TAP_2.0_完整安装包_2.3.1.2.zip` — 812,546,620 bytes  
+- `TAP_2.0_Complete_Install_2.3.1.2.zip` — 812,546,620 bytes  
   SHA-256: `86c050dc9f49d3dd60b84185d036cbc09c9c7dd83380f9b592905f3a2c2df275`
 
 The complete package contains the main `.wotmod`, the three API packages, the offline runtime and related resources. It contains no `account.dat`, passwords, or save data.

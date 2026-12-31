@@ -68,7 +68,7 @@ py -3.11 -m tank_workshop.app
 
 TAP 2.0「会师三军」将 15 个旧包和 150 项生效散件整合为一个 `TankAddonPack_2.0.wotmod`，共 18,926 项资源。完整安装包见 [TAP 2.0.0 发布页](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0)：
 
-- `TAP_2.0_完整安装包_2.3.1.2.zip` — 812,546,620 字节
+- `TAP_2.0_Complete_Install_2.3.1.2.zip` — 812,546,620 字节
 - SHA-256：`86c050dc9f49d3dd60b84185d036cbc09c9c7dd83380f9b592905f3a2c2df275`
 
 安装包包含主包、3 个界面 API 包、离线运行库及相关资源，不包含 `account.dat`、密码或存档数据。安装前请备份客户端，并阅读 [安装说明](docs/TAP_2.0_Installation_ZH-EN.md)。

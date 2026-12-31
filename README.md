@@ -68,7 +68,7 @@ Key paths:
 
 TAP 2.0 "Three Services United" consolidates 15 legacy packages and 150 active loose overlays into one `TankAddonPack_2.0.wotmod` with 18,926 resources. The complete installation package is available from the [TAP 2.0.0 release](https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0):
 
-- `TAP_2.0_完整安装包_2.3.1.2.zip` — 812,546,620 bytes
+- `TAP_2.0_Complete_Install_2.3.1.2.zip` — 812,546,620 bytes
 - SHA-256: `86c050dc9f49d3dd60b84185d036cbc09c9c7dd83380f9b592905f3a2c2df275`
 
 The package contains the main mod, the three interface API packages, the offline runtime and related resources. It contains no `account.dat`, passwords or save data. See the [installation guide](docs/TAP_2.0_Installation_ZH-EN.md) before installing and back up the client first.

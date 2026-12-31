@@ -4,7 +4,7 @@
 > 版本 / Release: **TAP 2.0「会师三军」 / Tank Add-on Pack 2.0 "Three Services United"**  
 > 客户端 / Client: **World of Tanks 2.3.1.2**  
 > 主包 / Main package: `TankAddonPack_2.0.wotmod`（version `2.0.0`）  
-> 发布包 / Package: `TAP_2.0_完整安装包_2.3.1.2.zip`（812,546,620 字节）  
+> 发布包 / Package: `TAP_2.0_Complete_Install_2.3.1.2.zip`（812,546,620 字节）  
 > SHA-256: `86c050dc9f49d3dd60b84185d036cbc09c9c7dd83380f9b592905f3a2c2df275`  
 > 下载 / Download: <https://github.com/Landiesama/offharbour-workshop/releases/tag/tap-2.0.0>
 
